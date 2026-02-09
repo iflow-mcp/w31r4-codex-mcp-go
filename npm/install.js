@@ -7,7 +7,7 @@ const { execSync } = require('child_process');
 
 const packageJson = require('./package.json');
 const version = packageJson.version;
-const REPO = 'w31r4/codex-mcp-go';
+const REPO = 'iflow-mcp/w31r4-codex-mcp-go';
 
 const platformMap = {
   'darwin': 'Darwin',
